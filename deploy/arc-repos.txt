@@ -1,5 +1,6 @@
 # Repositories whose workflows use the self-hosted Arc fleet.
 # One exact repository name or glob per line.
+conductor2
 nowplaying3
 rbx-restore
 rbxport
